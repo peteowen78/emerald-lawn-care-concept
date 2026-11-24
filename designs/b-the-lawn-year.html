@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Emerald Lawn Care: B, The Lawn Year (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5EFE1; --paper2:#ECE3CE; --ink:#1E261C; --mute:#5B6253; --em:#1D5A3B; --line:#D3C8AE;
+  --spring:#E2BC32; --esummer:#5E9E46; --lsummer:#C68E2C; --autumn:#B2522D; --winter:#6F95AC;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 "Instrument Sans",system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.serif{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto}
+.eyebrow{font:600 .78rem/1 "Instrument Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--em);margin:0 0 14px}
+
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{display:block;font:600 1.7rem/1 Fraunces,serif;letter-spacing:-.01em}
+.logo i{display:block;font:italic 400 .9rem/1.2 Fraunces,serif;color:var(--mute)}
+nav{display:flex;align-items:center;gap:24px;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none}
+nav .tel{background:var(--em);color:var(--paper);padding:10px 16px;border-radius:6px;white-space:nowrap}
+@media (max-width:900px){nav a:not(.tel){display:none}}
+@media (max-width:420px){.logo i{display:none}nav .tel{font-size:.85rem;padding:9px 12px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(calc(100svh - 81px),760px)}
+.hero .text{padding:clamp(36px,6vw,80px) clamp(16px,4vw,56px) clamp(36px,5vw,64px) max(clamp(16px,4vw,40px),calc((100vw - 1240px)/2 + 40px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font:400 clamp(2.7rem,5.4vw,4.8rem)/.98 Fraunces,serif;letter-spacing:-.025em;margin:0 0 22px}
+.hero h1 em{font-style:italic;color:var(--em)}
+.hero p{max-width:42ch;margin:0 0 28px;font-size:1.12rem;color:#353d31}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:15px 22px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.fill{background:var(--em);color:var(--paper)}
+.btn.line{border:1.5px solid var(--ink)}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.wheel{position:absolute;right:clamp(14px,3vw,40px);bottom:clamp(14px,3vw,40px);width:clamp(170px,20vw,250px);aspect-ratio:1;background:var(--paper);border-radius:50%;padding:12px;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}
+.wheel svg{width:100%;height:100%}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero .pic{order:-1;height:56vw;min-height:260px}.hero .text{padding:32px 16px 40px}.wheel{width:150px}}
+
+/* this month */
+.now{background:var(--ink);color:var(--paper)}
+.now .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 36px;align-items:center;padding-top:26px;padding-bottom:26px}
+.now .m{font:italic 400 2.2rem/1 Fraunces,serif;color:var(--winter)}
+.now p{margin:0}
+.now a{color:var(--paper);font-weight:600;white-space:nowrap}
+@media (max-width:760px){.now .wrap{grid-template-columns:1fr}}
+
+section.ch{padding:clamp(56px,8vw,110px) 0}
+h2.serif{font-weight:400;font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 18px}
+h2 em{font-style:italic;color:var(--em)}
+.lede{max-width:58ch;color:#353d31;margin:0}
+
+/* chapters */
+.chapters{margin-top:44px;border-top:1px solid var(--line)}
+.c{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.3fr);gap:16px 36px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.c .n{font:italic 400 2.6rem/1 Fraunces,serif;color:var(--s)}
+.c h3{font:600 1.7rem/1.1 Fraunces,serif;margin:0;display:flex;align-items:center;gap:12px}
+.c h3:before{content:"";width:14px;height:14px;border-radius:50%;background:var(--s);flex:none}
+.c p{margin:0;color:#353d31}
+@media (max-width:760px){.c{grid-template-columns:52px minmax(0,1fr)}.c p{grid-column:2}.c .n{font-size:2rem}}
+
+/* extras */
+.extras{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.extras img{border-radius:4px;aspect-ratio:5/4;object-fit:cover;width:100%}
+.extras dl{margin:24px 0 0;display:grid;gap:18px}
+.extras dt{font:600 1.2rem/1.2 Fraunces,serif}
+.extras dd{margin:4px 0 0;color:#353d31}
+@media (max-width:860px){.extras{grid-template-columns:1fr}}
+
+/* programmes */
+.progs{background:var(--paper2)}
+.ptable{margin-top:38px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line);background:var(--paper)}
+.p{padding:30px 26px;border-right:1px solid var(--line)}
+.p:last-child{border-right:0}
+.p h3{font:600 1.9rem/1 Fraunces,serif;margin:0 0 6px}
+.p .pr{font:italic 400 1.15rem/1.3 Fraunces,serif;color:var(--em);margin:0 0 18px}
+.p .pr b{font-style:normal;font-weight:600;font-size:2rem}
+.dots{display:flex;gap:6px;margin:0 0 16px}
+.dots i{width:16px;height:16px;border-radius:50%}
+.p ul{margin:0;padding-left:18px;color:#353d31}
+.p li{margin-bottom:6px}
+.fine{font-size:.92rem;color:var(--mute);margin:16px 0 0}
+@media (max-width:860px){.ptable{grid-template-columns:1fr}.p{border-right:0;border-bottom:1px solid var(--line)}.p:last-child{border-bottom:0}}
+
+/* guide */
+.guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:38px}
+.tip{border-top:3px solid var(--em);padding-top:18px}
+.tip b{display:block;font:600 1.2rem/1.25 Fraunces,serif;margin-bottom:8px}
+.tip p{margin:0;color:#353d31}
+@media (max-width:860px){.guide{grid-template-columns:1fr}}
+
+/* story */
+.story{background:var(--em);color:var(--paper)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.story blockquote{margin:0;font:400 clamp(1.6rem,2.8vw,2.4rem)/1.25 Fraunces,serif;letter-spacing:-.01em}
+.story cite{display:block;font:600 .95rem/1 "Instrument Sans",system-ui,sans-serif;margin-top:20px;font-style:normal;opacity:.85}
+.story .side{display:grid;gap:22px}
+.story .side p{margin:0;font:italic 400 1.15rem/1.45 Fraunces,serif}
+.story .side span{display:block;font:600 .88rem/1 "Instrument Sans",system-ui,sans-serif;font-style:normal;margin-top:8px;opacity:.8}
+.story .eyebrow{color:#CFE3C6}
+@media (max-width:860px){.story .wrap{grid-template-columns:1fr}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.card{background:#fff;border:1px solid var(--line);padding:30px;border-radius:4px}
+.card dl{margin:0;display:grid;gap:16px}
+.card dt{font:600 .78rem/1 "Instrument Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.card dd{margin:6px 0 0;font:400 1.25rem/1.35 Fraunces,serif;overflow-wrap:anywhere}
+.towns{margin:22px 0 0;color:#353d31}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:.88rem;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Emerald Lawn Care website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Emerald Lawn Care">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="none" stroke="#1D5A3B" stroke-width="1.5"/>
+        <path d="M24 2a22 22 0 0 1 22 22H24Z" fill="#E2BC32"/><path d="M46 24a22 22 0 0 1-22 22V24Z" fill="#5E9E46"/><path d="M24 46A22 22 0 0 1 2 24h22Z" fill="#B2522D"/><path d="M2 24A22 22 0 0 1 24 2v22Z" fill="#6F95AC"/>
+        <path d="M24 12 36 24 24 36 12 24Z" fill="#1D5A3B"/><path d="M24 17 31 24 24 31 17 24Z" fill="#F5EFE1" opacity=".25"/>
+      </svg>
+      <span><b>Emerald</b><i>for a gem of a lawn, all year round</i></span>
+    </a>
+    <nav><a href="#year">The year</a><a href="#programmes">Programmes</a><a href="#guide">Lawn guide</a><a href="#contact">Contact</a><a class="tel" href="tel:08004580483">0800 458 0483</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="text">
+    <p class="eyebrow">Lawn treatment in Cheshire</p>
+    <h1>Every season, your lawn needs <em>something different.</em></h1>
+    <p>We plan the whole year for you: feeding in spring and summer, moss control in autumn and winter, and the right extra treatment at the right moment. A local family team from Winsford, treating each lawn individually.</p>
+    <div class="btns"><a class="btn fill" href="#contact">Book a free lawn visit</a><a class="btn line" href="#year">See the lawn year</a></div>
+  </div>
+  <div class="pic">
+    <img src="files/AdobeStock_484686420.jpg" alt="A lush lawn with conifers and shrubs behind">
+    <div class="wheel" aria-label="The five seasonal visits round the year">
+      <svg viewBox="0 0 200 200">
+        <g fill="none" stroke-width="22">
+          <circle cx="100" cy="100" r="78" stroke="#E2BC32" stroke-dasharray="90 400" transform="rotate(-90 100 100)"/>
+          <circle cx="100" cy="100" r="78" stroke="#5E9E46" stroke-dasharray="90 400" transform="rotate(-18 100 100)"/>
+          <circle cx="100" cy="100" r="78" stroke="#C68E2C" stroke-dasharray="90 400" transform="rotate(54 100 100)"/>
+          <circle cx="100" cy="100" r="78" stroke="#B2522D" stroke-dasharray="90 400" transform="rotate(126 100 100)"/>
+          <circle cx="100" cy="100" r="78" stroke="#6F95AC" stroke-dasharray="90 400" transform="rotate(198 100 100)"/>
+        </g>
+        <text x="100" y="94" text-anchor="middle" font-family="Fraunces,serif" font-size="34" font-style="italic" fill="#1E261C">5</text>
+        <text x="100" y="116" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="11" letter-spacing="2" fill="#5B6253">VISITS A YEAR</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="now">
+  <div class="wrap">
+    <span class="m">Coming up</span>
+    <p><strong>The winter treatment.</strong> Carried out December to February, it targets moss while it tries to take hold, and feeds the lawn to help keep winter disease away.</p>
+    <a href="#contact">Book before it starts</a>
+  </div>
+</div>
+
+<section class="ch" id="year">
+  <div class="wrap">
+    <p class="eyebrow">The lawn year</p>
+    <h2 class="serif">Five visits, <em>each one for its season.</em></h2>
+    <p class="lede">Every programme is built round these five treatments. We come at the right time, so you don't have to remember.</p>
+    <div class="chapters">
+      <div class="c" style="--s:var(--spring)"><span class="n">i</span><h3>Spring</h3><p>A granular feed designed to work at cooler temperatures lifts the lawn out of winter and gets it growing, with a weed killer or moss control for the spring flush of weeds.</p></div>
+      <div class="c" style="--s:var(--esummer)"><span class="n">ii</span><h3>Early summer</h3><p>An essential top up for a thicker, greener lawn: a dry granular feed to see it through the summer, and a weed treatment to clear what has come up.</p></div>
+      <div class="c" style="--s:var(--lsummer)"><span class="n">iii</span><h3>Late summer</h3><p>A controlled release, no scorch feed that needs no watering in, to keep colour and density, plus a selective weed killer for the stragglers.</p></div>
+      <div class="c" style="--s:var(--autumn)"><span class="n">iv</span><h3>Autumn</h3><p>As the season ends, moss starts to move in. A liquid moss killer with a low nitrogen feed, rain fast once dry, so it won't mark the lawn or stain the patio.</p></div>
+      <div class="c" style="--s:var(--winter)"><span class="n">v</span><h3>Winter</h3><p>December to February. A liquid treatment that targets moss and carries the nutrients the lawn needs to fend off winter disease.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch" style="padding-top:0">
+  <div class="wrap extras">
+    <img src="files/AdobeStock_169291031.jpg" alt="A gardener edging a green lawn beside a white gravel path, seen from above">
+    <div>
+      <p class="eyebrow">At the right moment</p>
+      <h2 class="serif">Extra care, <em>when the lawn needs it.</em></h2>
+      <dl>
+        <div><dt>Hollow tine aeration</dt><dd>Small plugs taken out to ease compaction, so air, water and feed reach the roots. Autumn or early spring.</dd></div>
+        <div><dt>Scarification</dt><dd>Thatch and moss raked out from the base of the grass, usually after aeration. We take all the debris away.</dd></div>
+        <div><dt>Overseeding and top dressing</dt><dd>New seed for thin and bare patches; a sand or peat dressing to level the lawn and help it drain or hold water.</dd></div>
+        <div><dt>H2O treatment</dt><dd>Helps water soak deeper into the soil, so the lawn copes better in dry spells.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="ch progs" id="programmes">
+  <div class="wrap">
+    <p class="eyebrow">Programmes</p>
+    <h2 class="serif">Choose <em>your year.</em></h2>
+    <div class="ptable">
+      <div class="p"><h3>Standard</h3><p class="pr">from <b>£16.00</b> per treatment</p>
+        <div class="dots"><i style="background:var(--spring)"></i><i style="background:var(--esummer)"></i><i style="background:var(--lsummer)"></i><i style="background:var(--autumn)"></i><i style="background:var(--winter)"></i></div>
+        <ul><li>The five seasonal visits</li><li>Winter visit includes moss control</li></ul></div>
+      <div class="p"><h3>Advantage</h3><p class="pr">from <b>£13.33</b> per month</p>
+        <div class="dots"><i style="background:var(--spring)"></i><i style="background:var(--esummer)"></i><i style="background:var(--lsummer)"></i><i style="background:var(--autumn)"></i><i style="background:var(--winter)"></i></div>
+        <ul><li>The five seasonal visits, with winter free</li><li>Plus aeration</li><li>Plus scarification</li></ul></div>
+      <div class="p"><h3>Premier</h3><p class="pr">from <b>£16.00</b> per month</p>
+        <div class="dots"><i style="background:var(--spring)"></i><i style="background:var(--esummer)"></i><i style="background:var(--lsummer)"></i><i style="background:var(--autumn)"></i><i style="background:var(--winter)"></i></div>
+        <ul><li>The five seasonal visits, with winter free</li><li>Plus H2O water management, or growth regulator if you prefer</li></ul></div>
+    </div>
+    <p class="fine">Prices depend on the size of your lawn. Pay by Direct Debit, or pay for the whole year up front and save 10%. Recommend us to a friend, neighbour or relative and get £10 off your next invoice when they join. Our products are safe for children and pets.</p>
+  </div>
+</section>
+
+<section class="ch" id="guide">
+  <div class="wrap">
+    <p class="eyebrow">The Emerald guide to a gem of a lawn</p>
+    <h2 class="serif">Your part, <em>between our visits.</em></h2>
+    <p class="lede">We don't mow, but we are happy to recommend someone reliable, and we work alongside your gardener. A few things from our own guide:</p>
+    <div class="guide">
+      <div class="tip"><b>Mow high</b><p>Never cut lower than an inch from the soil. In long dry spells, cut once a week, in the evening.</p></div>
+      <div class="tip"><b>Mind treatment day</b><p>Cut the lawn two days before a treatment, then leave it for two or three days after.</p></div>
+      <div class="tip"><b>Water early or late</b><p>Water in the evening or early morning, every three or four days when it is dry, before the lawn starts to suffer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ch story">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">A lawn with a deadline</p>
+      <blockquote>"On the wedding day in July the lawn was terrific, so much so that our nearly 200 guests all thought it necessary to comment to that effect."<cite>R. Rutherford, on the lawn used for their son's wedding reception</cite></blockquote>
+    </div>
+    <div class="side">
+      <p>"Now it's like walking on a 'soft velvet carpet'..."<span>Andrew B, Warrington</span></p>
+      <p>"Thanks for the hard work this year. Grass looked best it ever has done in the decade we've lived here."<span>Chris, Sandiway, Northwich</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Start your lawn year</p>
+      <h2 class="serif">A free visit, <em>and a plan for your lawn.</em></h2>
+      <p class="lede">Call or email to arrange a time. We'll look at your lawn and give you a detailed, no obligation report and quote. Then it's up to you.</p>
+      <p class="towns">We treat lawns throughout Cheshire, including in Winsford, Northwich, Hartford, Davenham, Sandiway, Whitegate, Goostrey, Frodsham, Nantwich, Wybunbury, Betley, Tarporley, Lymm and Warrington.</p>
+    </div>
+    <div class="card">
+      <dl>
+        <div><dt>Freephone</dt><dd><a href="tel:08004580483">0800 458 0483</a></dd></div>
+        <div><dt>Mobile</dt><dd><a href="tel:07932140369">07932 140369</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@emeraldlawnscheshire.co.uk">info@emeraldlawnscheshire.co.uk</a></dd></div>
+        <div><dt>Office</dt><dd>36 Rosemary Crescent, Winsford, Cheshire CW7 4ET</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Emerald Lawn Care Cheshire Ltd. Company no. 16050913.</span><span>Design idea by Pete Owen Design. Headlines are proposed copy; treatments, prices, tips, reviews and contact details are from the current Emerald website.</span></div></footer>
+</body>
+</html>

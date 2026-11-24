@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Emerald Lawn Care: A, Best on the Street (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0C3A25; --em:#14774A; --stripe:#2F9C61; --chalk:#F4F1E6; --lime:#D9F36B; --ink:#0B2017; --mute:#4D6357;
+  --wrap:1240px;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--chalk);color:var(--ink);font:400 1.0625rem/1.6 Archivo,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.disp{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.88}
+
+/* stripes */
+.stripes{background:repeating-linear-gradient(90deg,var(--em) 0 64px,var(--stripe) 64px 128px)}
+.stripes-d{background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 70px,transparent 70px 140px),var(--deep)}
+
+/* header */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{display:block;font:900 2rem/.8 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.logo small{display:block;white-space:nowrap;font:500 .72rem/1 Archivo,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-top:6px;opacity:.9}
+.nav{display:flex;align-items:center;gap:26px;font-weight:500;font-size:.95rem}
+.nav a{text-decoration:none}
+.nav .call{background:var(--lime);color:var(--deep);padding:11px 18px;border-radius:999px;font-weight:700;white-space:nowrap}
+@media (max-width:900px){.nav a:not(.call){display:none}}
+@media (max-width:420px){.logo small{letter-spacing:.08em;font-size:.62rem}.nav .call{padding:10px 14px;font-size:.85rem}.logo b{font-size:1.6rem}.logo svg{width:38px;height:38px}}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,30,18,.55) 0%,rgba(6,30,18,0) 30%,rgba(6,30,18,.25) 55%,rgba(6,30,18,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(36px,6vw,72px)}
+.hero h1{font-size:clamp(3.6rem,11.5vw,10.5rem);margin:0 0 18px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{max-width:44ch;font-size:clamp(1.05rem,1.5vw,1.25rem);margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn.lime{background:var(--lime);color:var(--deep)}
+.btn.ghost{border:2px solid rgba(255,255,255,.8);color:#fff}
+.btn.dark{background:var(--deep);color:#fff}
+
+/* house number plaque */
+.plaque{position:absolute;z-index:3;right:clamp(16px,5vw,72px);top:clamp(110px,16vh,170px);background:var(--chalk);color:var(--deep);border-radius:14px;padding:14px 22px 16px;transform:rotate(4deg);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);text-align:center}
+.plaque span{display:block;font:500 .72rem/1 Archivo,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.plaque b{display:block;font:900 4.2rem/.9 "Big Shoulders Display",Impact,sans-serif;margin-top:4px}
+@media (max-width:700px){.plaque{display:none}}
+
+/* bands */
+.band{padding:clamp(56px,9vw,120px) 0}
+.kicker{font:700 .8rem/1 Archivo,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--em);margin:0 0 16px}
+h2.disp{font-size:clamp(2.8rem,7vw,6rem);margin:0 0 22px}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.intro p{max-width:52ch;margin:0 0 16px}
+.intro figure{margin:0;position:relative}
+.intro figure img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.intro figcaption{position:absolute;left:-14px;bottom:22px;background:var(--lime);color:var(--deep);font:700 .9rem/1.2 Archivo,system-ui,sans-serif;padding:10px 14px;border-radius:10px;max-width:70%}
+@media (max-width:860px){.intro{grid-template-columns:1fr}.intro figcaption{left:12px}}
+
+/* scoreboard */
+.score{color:#fff}
+.score .kicker,.cta .kicker{color:var(--lime)}
+.ticks{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden}
+.ticks li{background:var(--deep);padding:26px 22px}
+.ticks b{display:block;font:800 1.6rem/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;margin-bottom:8px;color:var(--lime)}
+.ticks p{margin:0;font-size:.98rem;opacity:.9}
+@media (max-width:900px){.ticks{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.ticks{grid-template-columns:1fr}}
+
+/* programmes */
+.progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.prog{background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.prog .head{padding:24px 24px 20px;color:#fff}
+.prog h3{font:900 2.6rem/.9 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;margin:0}
+.prog .price{margin-top:12px;font-weight:500}
+.prog .price b{font:800 2.4rem/1 "Big Shoulders Display"}
+.prog ul{list-style:none;margin:0;padding:20px 24px 26px;display:grid;gap:9px}
+.prog li{padding-left:28px;position:relative}
+.prog li:before{content:"";position:absolute;left:0;top:.42em;width:14px;height:14px;transform:rotate(45deg);background:repeating-linear-gradient(90deg,var(--em) 0 4px,var(--stripe) 4px 8px)}
+.prog li.plus{font-weight:700}
+.prog.feat{outline:3px solid var(--lime);outline-offset:-3px}
+.note{font-size:.92rem;color:var(--mute);margin:18px 0 0;max-width:70ch}
+@media (max-width:900px){.progs{grid-template-columns:1fr}}
+
+/* stripe year */
+.year{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:34px;border-radius:18px;overflow:hidden;color:#fff}
+.year div{padding:26px 20px 30px;min-height:230px}
+.year div:nth-child(odd){background:var(--em)}
+.year div:nth-child(even){background:var(--stripe)}
+.year b{display:block;font:900 1.9rem/.95 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;margin-bottom:10px}
+.year p{margin:0;font-size:.95rem}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.extras span{background:#fff;border-radius:999px;padding:9px 16px;font-weight:500;font-size:.95rem}
+@media (max-width:900px){.year{grid-template-columns:1fr}.year div{min-height:0}}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:34px}
+.q{background:#fff;border-radius:18px;padding:clamp(24px,3vw,38px);margin:0}
+.q p{margin:0 0 16px;font-size:1.08rem}
+.q.big{background:var(--deep);color:#fff;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.q.big p{font:800 clamp(2rem,3.6vw,3.2rem)/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase}
+.q cite{font-style:normal;font-weight:700;font-size:.92rem}
+.q.big cite{color:var(--lime)}
+@media (max-width:860px){.reviews{grid-template-columns:1fr}.q.big{grid-row:auto}}
+
+/* streets */
+.streets{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.streets span{font:800 1.35rem/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;background:var(--chalk);color:var(--deep);padding:12px 16px 10px;border-radius:8px;border:2px solid var(--deep)}
+
+/* photo strip */
+.strip{height:clamp(220px,32vw,420px);position:relative;overflow:hidden}
+.strip img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+
+/* contact */
+.cta{color:#fff;text-align:center}
+.cta h2{max-width:14ch;margin-left:auto;margin-right:auto}
+.cta p{max-width:52ch;margin:0 auto 28px}
+.cta .btns{justify-content:center}
+.small{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;text-align:left}
+.small div{background:rgba(255,255,255,.08);border-radius:14px;padding:20px}
+.small b{display:block;color:var(--lime);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+@media (max-width:760px){.small{grid-template-columns:1fr}}
+footer{background:var(--ink);color:rgba(255,255,255,.75);font-size:.88rem;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+.email{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Emerald Lawn Care website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Emerald Lawn Care">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lg"><path d="M24 2 46 24 24 46 2 24Z"/></clipPath></defs><g clip-path="url(#lg)"><rect width="48" height="48" fill="#14774A"/><g fill="#D9F36B"><rect x="8" y="-10" width="7" height="70" transform="rotate(45 24 24)"/><rect x="22" y="-10" width="7" height="70" transform="rotate(45 24 24)"/><rect x="36" y="-10" width="7" height="70" transform="rotate(45 24 24)"/></g></g><path d="M24 2 46 24 24 46 2 24Z" fill="none" stroke="#F4F1E6" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <span><b>Emerald</b><small>Lawn care · Cheshire</small></span>
+    </a>
+    <nav class="nav"><a href="#year">Treatments</a><a href="#programmes">Prices</a><a href="#reviews">Reviews</a><a href="#contact">Free visit</a><a class="call" href="tel:08004580483">0800 458 0483</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="files/AdobeStock_258283044.jpg" alt="A thick, striped green lawn">
+  <div class="plaque"><span>The best lawn on</span><b>Your St.</b></div>
+  <div class="wrap">
+    <h1 class="disp">The best lawn on <em>the street.</em></h1>
+    <p>Feeding, weed and moss control, aeration and scarification for Cheshire lawns. A local family team that eats, sleeps and breathes lawns.</p>
+    <div class="btns"><a class="btn lime" href="#contact">Book a free lawn visit</a><a class="btn ghost" href="tel:08004580483">Freephone 0800 458 0483</a></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap intro">
+    <div>
+      <p class="kicker">For a gem of a lawn</p>
+      <h2 class="disp">The neighbours will ask.</h2>
+      <p>Our customers keep telling us the same thing: people stop and comment. Passers by, friends, nearly two hundred wedding guests. That is what a properly fed, weed free, moss free lawn does.</p>
+      <p>Emerald is an independent, family run lawn treatment team from Winsford. We look at your lawn, write you a report, and plan treatments for the year that suit its size and condition. You keep mowing; we do the rest.</p>
+      <div class="btns"><a class="btn dark" href="#programmes">See the programmes</a></div>
+    </div>
+    <figure>
+      <img src="files/AdobeStock_169291031.jpg" alt="A gardener edging a bright green lawn beside a white gravel path, seen from above">
+      <figcaption>Every lawn treated individually, and with love.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band score stripes-d">
+  <div class="wrap">
+    <p class="kicker">Good to know</p>
+    <h2 class="disp">No catches.</h2>
+    <ul class="ticks">
+      <li><b>Safe</b><p>Our products are safe for children and pets. Just let each treatment dry and settle first.</p></li>
+      <li><b>Your gardener stays</b><p>We don't mow. We work alongside your gardener and can recommend a reliable mowing service.</p></li>
+      <li><b>£10 off</b><p>Off your next invoice for every friend, neighbour or relative who joins. No limit.</p></li>
+      <li><b>10% off</b><p>When you pay for the whole year up front. Or spread it by Direct Debit.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="year">
+  <div class="wrap">
+    <p class="kicker">The lawn year</p>
+    <h2 class="disp">Five visits. One great lawn.</h2>
+    <div class="year">
+      <div><b>Spring</b><p>A granular feed made for cooler days lifts the lawn out of winter, with weed or moss control.</p></div>
+      <div><b>Early summer</b><p>A top up for a thicker, greener lawn, plus a weed treatment.</p></div>
+      <div><b>Late summer</b><p>A slow release, no scorch feed that needs no watering in, and another go at the weeds.</p></div>
+      <div><b>Autumn</b><p>A moss killer with a low nitrogen feed, rain fast once dry.</p></div>
+      <div><b>Winter</b><p>December to February. Moss control with nutrients to help keep winter disease away.</p></div>
+    </div>
+    <div class="extras"><span>Hollow tine aeration</span><span>Scarification</span><span>Overseeding</span><span>Top dressing</span><span>H2O wetting treatment</span></div>
+  </div>
+</section>
+
+<section class="band" id="programmes" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Programmes</p>
+    <h2 class="disp">Pick your pitch.</h2>
+    <div class="progs">
+      <div class="prog"><div class="head stripes"><h3>Standard</h3><div class="price">from <b>£16.00</b> per treatment</div></div>
+        <ul><li>Spring</li><li>Early summer</li><li>Late summer</li><li>Autumn</li><li>Winter, including moss control</li></ul></div>
+      <div class="prog feat"><div class="head stripes-d"><h3>Advantage</h3><div class="price">from <b>£13.33</b> per month</div></div>
+        <ul><li>All five seasonal visits</li><li>Winter treatment free</li><li class="plus">Plus aeration</li><li class="plus">Plus scarification</li></ul></div>
+      <div class="prog"><div class="head stripes"><h3>Premier</h3><div class="price">from <b>£16.00</b> per month</div></div>
+        <ul><li>All five seasonal visits</li><li>Winter treatment free</li><li class="plus">Plus H2O water management</li><li>Or swap it for growth regulator</li></ul></div>
+    </div>
+    <p class="note">Prices depend on the size of your lawn. Ask for a free, no obligation visit and we will give you a report and an exact quote.</p>
+  </div>
+</section>
+
+<div class="strip"><img src="files/AdobeStock_484686420.jpg" alt="A lush lawn in front of conifers and shrubs"></div>
+
+<section class="band" id="reviews">
+  <div class="wrap">
+    <p class="kicker">From the neighbours</p>
+    <h2 class="disp">Much admired.</h2>
+    <div class="reviews">
+      <blockquote class="q big"><p>"Grass looked best it ever has done in the decade we've lived here."</p><cite>Chris, Sandiway, Northwich</cite></blockquote>
+      <blockquote class="q"><p>"No moss, no weeds, just green green grass which is a pleasure to cut and is much admired by friends and neighbors."</p><cite>David and Claire, Nantwich</cite></blockquote>
+      <blockquote class="q"><p>"Super friendly, professional and cleaned up the mud etc off the driveway and paths! Such a breath of fresh air."</p><cite>Nina, Davenham</cite></blockquote>
+    </div>
+    <p class="kicker" style="margin-top:56px">Lawns we look after, all over Cheshire</p>
+    <div class="streets"><span>Winsford</span><span>Northwich</span><span>Hartford</span><span>Davenham</span><span>Sandiway</span><span>Whitegate</span><span>Goostrey</span><span>Frodsham</span><span>Nantwich</span><span>Wybunbury</span><span>Betley</span><span>Tarporley</span><span>Lymm</span><span>Warrington</span></div>
+  </div>
+</section>
+
+<section class="band cta stripes-d" id="contact">
+  <div class="wrap">
+    <p class="kicker">Free lawn visit</p>
+    <h2 class="disp">Make yours the one they talk about.</h2>
+    <p>Call free, or send us a message. We'll arrange a time to look at your lawn and give you a no obligation report and quote.</p>
+    <div class="btns"><a class="btn lime" href="tel:08004580483">Freephone 0800 458 0483</a><a class="btn ghost" href="mailto:info@emeraldlawnscheshire.co.uk">Email us</a></div>
+    <div class="small">
+      <div><b>Phone</b>Freephone 0800 458 0483<br>Mobile 07932 140369</div>
+      <div><b>Email</b><span class="email">info@emeraldlawnscheshire.co.uk</span></div>
+      <div><b>Find us</b>36 Rosemary Crescent, Winsford, Cheshire CW7 4ET</div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Emerald Lawn Care Cheshire Ltd. Company no. 16050913.</span><span>Design idea by Pete Owen Design. Headlines are proposed copy; prices, reviews and contact details are from the current Emerald website.</span></div></footer>
+</body>
+</html>
